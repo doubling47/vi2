@@ -1,0 +1,22 @@
+{
+  "size": "shorts",
+  "quality": "hd",
+  "set": "haveli",
+  "mood": "diya",
+  "ambience": "horror",
+  "characters": {
+    "dada": {"type": "old_man"},
+    "munni": {"type": "girl", "cloth": "#2457a6"},
+    "churail": {"type": "churail"}
+  },
+  "shots": [
+    {"text": "कौन है वहाँ?", "speaker": "dada", "cast": [{"id": "dada", "prop": "diya", "emotion": "scared"}], "camera": {"type": "close", "move": "push"}},
+    {"text": "दादा, दरवाज़ा तो मैंने बंद किया था।", "speaker": "munni", "cast": [{"id": "munni", "emotion": "scared", "action": "tremble"}], "camera": {"type": "close"}, "mood": "night"},
+    {"text": "तभी आँगन में पायल बजी।", "speaker": "narrator", "cast": [{"id": "churail"}], "camera": {"type": "feet", "move": "right"}, "mood": "blue", "sfx": "payal"},
+    {"text": "उस औरत के पैर उल्टे थे!", "speaker": "narrator", "cast": [{"id": "dada", "x": -1.5, "emotion": "scared", "prop": "diya"}, {"id": "churail", "x": 1.5, "action": "float"}], "camera": {"type": "wide"}, "sfx": "sting"},
+    {"text": "बहुत दिनों से भूखी हूँ मैं।", "speaker": "churail", "cast": [{"id": "churail", "action": "approach"}], "camera": {"type": "close", "move": "shake"}, "mood": "red"},
+    {"text": "अचानक वह चारों पैरों पर झुक गई।", "speaker": "narrator", "cast": [{"id": "churail", "action": "crawl"}], "camera": {"type": "medium"}, "mood": "blue", "sfx": "thud"},
+    {"text": "और दीवार पर चढ़ने लगी।", "speaker": "narrator", "cast": [{"id": "churail", "action": "climb"}], "camera": {"type": "wide"}, "mood": "blue", "sfx": "whoosh"},
+    {"text": "हम तीन थे, पर परछाइयाँ चार थीं।", "speaker": "narrator", "set": "shadows", "shadows": 4, "cast": [], "camera": {"type": "wide"}, "sfx": "heartbeat"}
+  ]
+}
